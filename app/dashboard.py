@@ -89,7 +89,7 @@ st.markdown(
 # ---------------------------------------------------------------------------
 
 st.sidebar.markdown(f"### 🛡️ PipelineShield AI")
-st.sidebar.caption("Hackathon 2025 · Freeware MVP")
+st.sidebar.caption("2026 TCS Hackathon · Team Mahesh, Sowmini, Gnanasekhar & Sreemathi")
 
 seed = st.sidebar.number_input("Random seed", min_value=1, max_value=10_000, value=42, step=1)
 hours = st.sidebar.slider("Time window (hours)", 6, 48, 24, step=2)
@@ -457,4 +457,4 @@ if not events_df.empty:
     st.plotly_chart(fig_t, use_container_width=True)
 
 st.markdown("---")
-st.caption("PipelineShield AI - Hackathon 2025 - freeware MVP. All synthetic data is generated locally; no cloud spend, no PII.")
+st.caption("PipelineShield AI · 2026 TCS Hackathon · Team: Mahesh, Sowmini, Gnanasekhar & Sreemathi · Freeware MVP. All synthetic data is generated locally; no cloud spend, no PII.")
